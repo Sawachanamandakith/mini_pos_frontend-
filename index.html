@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POS UI</title>
+    <!-- Tailwind CDN fallback for quick dev preview (no build step required).
+         This helps when you haven't run `npm install` / built CSS yet. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Simple card style so `.card` works even without PostCSS processing */
+      .card {
+        background: #ffffff;
+        box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+        border-radius: 12px;
+        padding: 1rem;
+      }
+      html, body, #root { height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
